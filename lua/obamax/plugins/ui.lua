@@ -1,6 +1,9 @@
--- Silver Point (colors/silver-point.lua) matches Rex; the background follows macOS like Rex does.
+-- Merino (colors/merino.lua) matches Rex; the background follows macOS like Rex does.
+require("github-theme").setup({
+	options = { transparent = true },
+})
 Obamax.background.load()
-vim.cmd.colorscheme("silver-point")
+vim.cmd.colorscheme("merino")
 
 require("mini.icons").setup({
 	-- Diagnostic signs, so the gutter draws from the same icon set as everything else.

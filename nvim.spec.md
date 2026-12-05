@@ -126,7 +126,7 @@ in visual mode, J and K move the selection up and down
 
 ### 2.1 Colorscheme
 
-- Silver Point (`colors/silver-point.lua`), a grayscale scheme matching Rex's built-in Silver Point theme. Code is told apart by brightness and style; only diagnostics, git and diff get soft colors. Transparent background.
+- Merino (`colors/merino.lua`), matching Rex's built-in Merino theme. Rex's Merino is GitHub's Primer palette, so it wraps `github-nvim-theme` (`github_dark_default` / `github_light_default`). Transparent background.
 - Light/dark follows the macOS appearance live, like Rex (checked every 3s and on focus). `<leader>us` flips it until the next system switch or restart.
 
 ### 2.2 icons
@@ -137,7 +137,7 @@ One icon source for every plugin
 ### 2.3 Tabline
 
 Each tab show the active window's file with its icon paddedd with **3** spaces.
-Active tab is bold in the brightest foreground of the palette
+Active tab is bold in the palette's accent blue
 
 ### 2.4 statusline
 
@@ -147,7 +147,7 @@ Active tab is bold in the brightest foreground of the palette
 ### 2.5 Windows labels
 
 `incline.nvim` shows a filename tag with the corresponding icon in the top right corner of each pane + [+] when unsaved. The tab is hidden when the cursor reach the same line
-The active pane's tag is bold in the brightest foreground of the palette
+The active pane's tag is bold in the palette's accent blue
 
 ### 2.6 Snacks
 
