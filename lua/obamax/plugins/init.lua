@@ -13,7 +13,6 @@ vim.api.nvim_create_autocmd("PackChanged", {
 
 vim.pack.add({
 	"https://github.com/folke/snacks.nvim",
-	"https://github.com/rebelot/kanagawa.nvim",
 	"https://github.com/nvim-mini/mini.icons",
 	"https://github.com/nvim-mini/mini.pairs",
 	"https://github.com/nvim-lualine/lualine.nvim",

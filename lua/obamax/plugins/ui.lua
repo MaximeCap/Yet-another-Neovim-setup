@@ -1,14 +1,6 @@
-require("kanagawa").setup({
-	transparent = true,
-	overrides = function(colors)
-		return {
-			TabLineSel = { fg = colors.theme.syn.fun, bold = true },
-			InclineNormal = { fg = colors.theme.syn.fun, bg = colors.theme.ui.float.bg },
-		}
-	end,
-})
+-- Silver Point (colors/silver-point.lua) matches Rex; the background follows macOS like Rex does.
 Obamax.background.load()
-vim.cmd.colorscheme("kanagawa")
+vim.cmd.colorscheme("silver-point")
 
 require("mini.icons").setup({
 	-- Diagnostic signs, so the gutter draws from the same icon set as everything else.

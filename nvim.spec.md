@@ -126,7 +126,8 @@ in visual mode, J and K move the selection up and down
 
 ### 2.1 Colorscheme
 
-- Kanagawa with `<leader>us` for switching between light and dark mode. The state must be saved and loaded between restart. transparent must be activated
+- Silver Point (`colors/silver-point.lua`), a grayscale scheme matching Rex's built-in Silver Point theme. Code is told apart by brightness and style; only diagnostics, git and diff get soft colors. Transparent background.
+- Light/dark follows the macOS appearance live, like Rex (checked every 3s and on focus). `<leader>us` flips it until the next system switch or restart.
 
 ### 2.2 icons
 
@@ -136,7 +137,7 @@ One icon source for every plugin
 ### 2.3 Tabline
 
 Each tab show the active window's file with its icon paddedd with **3** spaces.
-Active tab is bold with kanagawa palete primary color
+Active tab is bold in the brightest foreground of the palette
 
 ### 2.4 statusline
 
@@ -146,7 +147,7 @@ Active tab is bold with kanagawa palete primary color
 ### 2.5 Windows labels
 
 `incline.nvim` shows a filename tag with the corresponding icon in the top right corner of each pane + [+] when unsaved. The tab is hidden when the cursor reach the same line
-The active pane should make the tag colorized with primary color of Kanagawa palette
+The active pane's tag is bold in the brightest foreground of the palette
 
 ### 2.6 Snacks
 

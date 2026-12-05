@@ -1,7 +1,7 @@
 local map = vim.keymap.set
 
 -- UI
-map("n", "<leader>us", Obamax.background.toggle, { desc = "Toggle light/dark background" })
+map("n", "<leader>us", Obamax.background.toggle, { desc = "Toggle light/dark background (until next system switch)" })
 
 -- Words
 map("n", "]]", function()
