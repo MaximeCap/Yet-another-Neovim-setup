@@ -1,5 +1,15 @@
 -- Every server gets blink.cmp's completion capabilities, and is told the client handles
 -- file renames, so renaming in oil updates imports.
+-- uv's `python install --default` puts python shims in ~/.local/bin. Make sure
+-- Mason sees those before macOS's older /usr/bin/python3 when Neovim is launched
+-- from an environment that does not include ~/.local/bin early in PATH.
+local uv_bin = vim.fn.expand("~/.local/bin")
+local path_entries = vim.split(vim.env.PATH or "", ":", { trimempty = true })
+path_entries = vim.tbl_filter(function(entry)
+	return entry ~= uv_bin
+end, path_entries)
+vim.env.PATH = uv_bin .. ":" .. table.concat(path_entries, ":")
+
 vim.lsp.config("*", {
 	capabilities = require("blink.cmp").get_lsp_capabilities({
 		workspace = {

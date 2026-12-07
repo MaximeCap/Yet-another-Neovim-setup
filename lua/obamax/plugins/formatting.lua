@@ -48,6 +48,6 @@ require("conform").setup({
 		if vim.b[bufnr].disable_autoformat then
 			return
 		end
-		return { timeout_ms = 100, lsp_format = "fallback" }
+		return { timeout_ms = 2500, lsp_format = "fallback" }
 	end,
 })

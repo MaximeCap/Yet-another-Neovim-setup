@@ -262,6 +262,16 @@ local tools = {
 
 - Per server settings live in `after/lsp/<name>.lua`
   - Neovim 0.12 merges automatically, so there's no setup boilerplate
+- JSON and JSONC use `jsonls`; YAML uses `yamlls`
+  - Configure them in `after/lsp/jsonls.lua` and `after/lsp/yamlls.lua`
+  - Use `SchemaStore.nvim` for automatic schema associations based on known filenames in both servers
+  - Disable `yamlls`'s built-in schema catalog to avoid duplicate catalog sources
+  - Support explicit schemas through JSON's `$schema` property and YAML's `# yaml-language-server: $schema=...` comment, using local files or remote URLs
+  - Schemas provide property name and allowed value completions, hover documentation, and validation diagnostics
+  - Show schema completions through the existing Blink.cmp integration from 5.4
+- After implementation, check manually:
+  - Automatic schema completion in `package.json` and a GitHub Actions workflow
+  - Completion and validation with explicitly referenced custom schemas in JSON and YAML, covering local files and remote URLs
 
 ### 5.4 Completion
 
@@ -299,3 +309,12 @@ use mini pairs with defaults in insert and command mode
 ### 6.1 Git Signs and blame
 
 - `gitsigns.nvim` with defaults
+
+## 7. Markdown
+
+### 7.1 Browser preview
+
+- `sammaji/markdown-preview.nvim`, installed with `vim.pack` and configured with defaults in `plugins/notes.lua`
+- `:MarkdownPreview` opens a live browser preview of the current Markdown buffer with synchronized scrolling
+- `:MarkdownPreviewStop` stops the preview; `:MarkdownPreviewToggle` opens or stops it
+- The plugin downloads its pre-built preview server on first use and when it is out of date; no Node.js or build hook is needed
